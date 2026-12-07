@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://genhealpharma.com/sitemap.xml
